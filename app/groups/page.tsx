@@ -27,7 +27,7 @@ export default function GroupsPage() {
   }
 
   const handleJoinTelegram = () => {
-    window.open("https://t.me/+yLnhjIfks-w0Njg0")
+    window.open("https://t.me/Earnagent1")
   }
 
   if (!userData) {
