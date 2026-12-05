@@ -23,7 +23,7 @@ export default function GroupsPage() {
   }, [router])
 
   const handleJoinWhatsApp = () => {
-    window.open("https://chat.whatsapp.com/Fmp8BSFhPKUGixKT6gmAyi", "_blank")
+    window.open("https://chat.whatsapp.com/GSMxpFRNo5LJPkKRJSH9wy?s=cl&p=i&iam=2", "_blank")
   }
 
   const handleJoinTelegram = () => {
