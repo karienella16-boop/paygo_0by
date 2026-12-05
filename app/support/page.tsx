@@ -27,7 +27,7 @@ export default function SupportPage() {
 
   const handleTelegramSupport = () => {
     // Open Telegram support link in a new tab
-    const telegramUrl = "https://t.me/paygo_manager001"
+    const telegramUrl = "https://t.me/Philipas_domain"
     window.open(telegramUrl, "_blank")
   }
 
